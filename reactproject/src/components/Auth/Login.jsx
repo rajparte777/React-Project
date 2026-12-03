@@ -29,7 +29,7 @@ const Login = () => {
            type='email'
             placeholder='Enter your email'
             onChange={(e)=>{
-              setEmail(e.email)
+              setEmail(e.target.value)
             }} />
 
           <input 
@@ -38,7 +38,7 @@ const Login = () => {
            type='password'  
            placeholder='Enter Password' 
              onChange={(e)=>{
-              setPassword(e.password)
+              setPassword(e.target.value)
             }} />
 
         <button  className="border-2 border-emerald-200/40 bg-emerald-500 hover:bg-blue-300 text-white font-semibold rounded-xl text-lg py-3 px-4 transition-all duration-300"  type="submit"> Login</button>
